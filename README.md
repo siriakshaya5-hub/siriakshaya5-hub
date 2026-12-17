@@ -1,5 +1,5 @@
-# 👋 Hi, I'm M Siri Sai Akshaya!
 
+<img src="./banner.png" alt="M Siri Sai Akshaya" width="100%"/>
 <h3 align="center">Aspiring Software Developer | Tech Enthusiast | Lifelong Learner</h3>
 
 <p align="center">
